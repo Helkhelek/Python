@@ -1,0 +1,1 @@
+variable = "Himanshu is a gen z"
